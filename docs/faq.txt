@@ -1,0 +1,74 @@
+=== FAQ - ShopMaroc.ma ===
+Votre boutique e-commerce de confiance au Maroc
+
+--- COMMANDES ---
+
+Q: Comment passer une commande sur ShopMaroc ?
+R: Pour passer une commande, ajoutez les articles souhaités à votre panier, puis cliquez sur "Commander". Remplissez vos informations de livraison et choisissez votre mode de paiement. Vous recevrez une confirmation par email dans les 5 minutes.
+
+Q: Puis-je modifier ma commande après validation ?
+R: Vous pouvez modifier votre commande dans les 2 heures suivant la validation. Passé ce délai, la commande est en préparation et ne peut plus être modifiée. Contactez notre support à support@shopmaroc.ma
+
+Q: Comment annuler ma commande ?
+R: Vous pouvez annuler votre commande dans les 24 heures suivant la commande via votre espace client. Si la commande est déjà expédiée, vous devrez effectuer un retour à la réception.
+
+Q: Je n'ai pas reçu de confirmation de commande, que faire ?
+R: Vérifiez d'abord vos spams. Si vous ne trouvez pas l'email, connectez-vous à votre espace client pour vérifier le statut. Vous pouvez aussi contacter notre support au 05 22 00 00 00.
+
+Q: Comment suivre ma commande ?
+R: Un email avec un lien de suivi vous est envoyé dès l'expédition. Vous pouvez aussi suivre votre commande dans votre espace client sous "Mes commandes". Le numéro de suivi est disponible sous 24h après expédition.
+
+Q: Proposez-vous la livraison le jour même ?
+R: Oui, pour les commandes passées avant 10h, nous proposons la livraison le jour même à Casablanca, Rabat et Marrakech. Des frais supplémentaires de 29 DH s'appliquent.
+
+--- LIVRAISON ---
+
+Q: Quels sont les délais de livraison ?
+R: Livraison standard : 3 à 5 jours ouvrés partout au Maroc. Livraison express : 24 à 48h dans les grandes villes. Livraison internationale : 7 à 14 jours.
+
+Q: Quels sont les frais de livraison ?
+R: Livraison standard gratuite dès 300 DH d'achat. En dessous de 300 DH, les frais sont de 25 DH. Livraison express : 49 DH. Livraison internationale : à partir de 150 DH selon la destination.
+
+Q: Livrez-vous dans toutes les villes du Maroc ?
+R: Oui, nous livrons dans toutes les villes et régions du Maroc via nos partenaires Amana, Chronopost et CTM. Pour les zones rurales, le délai peut être de 5 à 7 jours ouvrés.
+
+Q: Que faire si je suis absent lors de la livraison ?
+R: Le livreur laissera un avis de passage. Vous pouvez reprogrammer la livraison via le lien dans votre email de suivi, ou récupérer votre colis en point relais dans les 5 jours.
+
+Q: Proposez-vous la livraison en point relais ?
+R: Oui, nous disposons de plus de 200 points relais au Maroc chez nos partenaires Carrefour, Guichet et bureaux de poste. Choisissez cette option lors du paiement.
+
+--- PAIEMENT ---
+
+Q: Quels moyens de paiement acceptez-vous ?
+R: Nous acceptons : les cartes bancaires Visa et Mastercard, le paiement à la livraison (cash), le virement bancaire, le paiement mobile via CMI Pay et Orange Money.
+
+Q: Le paiement en ligne est-il sécurisé ?
+R: Oui, toutes nos transactions sont sécurisées par le protocole SSL 256 bits. Nous utilisons la plateforme CMI certifiée PCI-DSS. Vos données bancaires ne sont jamais stockées sur nos serveurs.
+
+Q: Puis-je payer en plusieurs fois ?
+R: Oui, nous proposons le paiement en 3 fois sans frais pour les achats supérieurs à 1000 DH avec les cartes Visa et Mastercard des banques partenaires (Attijariwafa, BMCE, CIH).
+
+Q: Mon paiement a été refusé, que faire ?
+R: Vérifiez que votre carte est activée pour les paiements en ligne auprès de votre banque. Assurez-vous que le plafond n'est pas atteint. Essayez un autre moyen de paiement ou contactez votre banque.
+
+Q: Où puis-je trouver ma facture ?
+R: Votre facture est disponible dans votre espace client sous "Mes commandes" > "Détails" > "Télécharger la facture". Elle est aussi envoyée par email après chaque achat.
+
+--- RETOURS ET REMBOURSEMENTS ---
+
+Q: Quelle est votre politique de retour ?
+R: Vous disposez de 30 jours après réception pour retourner un article en bon état, dans son emballage d'origine. Les articles soldés sont échangeables uniquement.
+
+Q: Comment retourner un article ?
+R: Connectez-vous à votre espace client, allez dans "Mes commandes", sélectionnez l'article et cliquez sur "Retourner". Imprimez l'étiquette de retour gratuite et déposez le colis en point relais ou chez un transporteur.
+
+Q: Sous quel délai serai-je remboursé ?
+R: Une fois le retour reçu et vérifié (2 à 3 jours), le remboursement est effectué sous 5 à 10 jours ouvrés sur votre moyen de paiement initial. Par carte bancaire : 3 à 5 jours. En bon d'achat : immédiat.
+
+Q: Qui paie les frais de retour ?
+R: Les frais de retour sont gratuits si l'article est défectueux ou si nous avons fait une erreur. Pour un changement d'avis, les frais de retour de 25 DH sont à votre charge.
+
+Q: Puis-je échanger un article contre une autre taille ?
+R: Oui, les échanges sont possibles sous 30 jours. Faites votre demande dans votre espace client. Si la taille souhaitée est disponible, nous vous l'envoyons dès réception de votre retour.
+

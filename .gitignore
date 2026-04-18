@@ -1,0 +1,13 @@
+# Environnement virtuel (trop lourd)
+venv/
+.venv/
+
+# Variables d'environnement (SÉCURITÉ : contient ta clé API)
+.env
+
+# Base de données locale (se recréera automatiquement)
+chroma_db/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc

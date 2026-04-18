@@ -1,0 +1,41 @@
+=== GUIDE COMPTE CLIENT - ShopMaroc.ma ===
+
+--- CRÉER UN COMPTE ---
+1. Cliquez sur "S'inscrire" en haut de la page
+2. Renseignez votre prénom, nom, email et mot de passe
+3. Confirmez votre email en cliquant sur le lien reçu
+4. Votre compte est actif immédiatement
+
+--- GÉRER MON COMPTE ---
+
+Modifier mes informations personnelles :
+Connectez-vous > "Mon compte" > "Informations personnelles" > Modifiez et sauvegardez.
+
+Modifier mon mot de passe :
+"Mon compte" > "Sécurité" > "Changer le mot de passe". Un email de confirmation vous sera envoyé.
+
+Mot de passe oublié :
+Cliquez sur "Mot de passe oublié" sur la page de connexion. Entrez votre email et suivez les instructions.
+
+Supprimer mon compte :
+Envoyez une demande à privacy@shopmaroc.ma. La suppression est effective sous 30 jours. Vos commandes en cours seront honorées.
+
+--- MES COMMANDES ---
+Retrouvez toutes vos commandes dans "Mon compte" > "Mes commandes".
+Vous pouvez y : suivre vos colis, télécharger vos factures, demander un retour, laisser un avis.
+
+--- MES ADRESSES ---
+Vous pouvez enregistrer jusqu'à 5 adresses de livraison.
+"Mon compte" > "Mes adresses" > "Ajouter une adresse"
+
+--- MES MOYENS DE PAIEMENT ---
+Vous pouvez enregistrer jusqu'à 3 cartes bancaires pour payer plus rapidement.
+Vos données sont chiffrées et sécurisées par notre partenaire CMI.
+
+--- NOTIFICATIONS ---
+Choisissez vos préférences de notifications par email et SMS :
+- Confirmation de commande
+- Expédition et suivi
+- Promotions et offres spéciales
+- Newsletter hebdomadaire
+

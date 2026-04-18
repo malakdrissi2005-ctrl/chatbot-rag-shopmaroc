@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  chatbot:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./chroma_db:/app/chroma_db
+      - ./docs:/app/docs
+    restart: always
