@@ -1,18 +1,94 @@
+=== PROCESSUS DE LIVRAISON ET RETOUR - ShopMaroc.ma ===
 
-1. Livraison
-Chez ShopMaroc.ma, nous expédions vos produits dans les 1 à 3 jours ouvrés après la validation de votre commande. Nous proposons différentes options de livraison : standard (3 à 7 jours ouvrés), express (1 à 3 jours ouvrés), et livraison en point relais. Le coût de la livraison est calculé en fonction de votre région et du poids des articles commandés.
+--- LIVRAISON ---
 
-2. Suivi de la commande
-Dès que votre commande est expédiée, vous recevrez un email contenant le numéro de suivi. Vous pourrez suivre l'évolution de la livraison sur le site de notre partenaire de transport.
+Délais de traitement :
+Vos commandes sont traitées et expédiées sous 1 à 2 jours ouvrés après confirmation du paiement.
+Les commandes passées avant 14h sont généralement expédiées le jour même.
 
-3. Retour
-Si vous n'êtes pas satisfait de votre achat, vous avez la possibilité de retourner le produit dans les 14 jours suivant la réception. Les produits doivent être retournés dans leur état d'origine et dans leur emballage d'origine. Les frais de retour sont à la charge du client, sauf en cas de produit défectueux ou incorrect.
+Options de livraison disponibles :
 
-4. Remboursement
-Le remboursement sera effectué dans un délai de 10 à 15 jours ouvrés après la réception et la vérification du produit retourné. Le remboursement se fera sur le même mode de paiement utilisé lors de l'achat.
+1. Livraison Standard (recommandée)
+Délai : 3 à 5 jours ouvrés partout au Maroc
+Tarif : gratuit dès 300 DH, sinon 25 DH
+Transporteurs : Amana, CTM selon la région
 
-5. Échange
-Si vous souhaitez échanger un produit, vous pouvez le faire dans les 14 jours suivant l'achat. Si le produit est en rupture de stock, nous vous offrirons un remboursement ou un bon d'achat.
+2. Livraison Express
+Délai : 24 à 48 heures dans les grandes villes (Casablanca, Rabat, Marrakech, Fès, Tanger, Agadir)
+Tarif : 49 DH
+Disponible pour les commandes passées avant 12h
 
-6. Livraison Express
-Les commandes express sont traitées en priorité et livrées dans un délai de 1 à 3 jours ouvrés, selon votre localisation. La livraison express est disponible sur demande, avec un supplément de 50 MAD.
+3. Livraison Le Jour Même
+Disponible à Casablanca, Rabat et Marrakech
+Pour les commandes passées avant 10h
+Supplément de 29 DH
+
+4. Point Relais
+Délai : 3 à 5 jours ouvrés
+Tarif : 15 DH
+Plus de 200 points relais Carrefour, Guichet et bureaux de poste
+
+5. Livraison Internationale
+Délai : 7 à 14 jours ouvrés
+Tarif : à partir de 150 DH selon la destination
+Disponible vers l'Europe, les pays du Golfe et l'Afrique
+
+Suivi de commande :
+Dès expédition, vous recevez un SMS et un email avec le numéro de suivi.
+Suivi en temps réel disponible dans votre espace client sous "Mes commandes".
+Vous pouvez aussi suivre directement sur le site du transporteur.
+
+En cas d'absence lors de la livraison :
+Le livreur laisse un avis de passage avec un numéro à appeler.
+Vous avez 5 jours ouvrés pour reprogrammer la livraison ou récupérer en agence.
+Passé ce délai, le colis est retourné à nos entrepôts et un bon d'achat vous est remis.
+
+--- RETOURS ---
+
+Politique de retour :
+Vous disposez de 30 jours à compter de la date de réception pour retourner un article.
+
+Conditions de retour accepté :
+- Article non utilisé, dans son état d'origine
+- Emballage d'origine intact avec toutes les étiquettes
+- Accessoires et documents inclus (notice, câbles, etc.)
+
+Articles non retournables :
+- Produits d'hygiène ouverts (sous-vêtements, cosmétiques utilisés)
+- Articles personnalisés ou gravés
+- Téléchargements numériques après activation
+- Articles soldés (échangeables uniquement)
+
+Procédure de retour étape par étape :
+1. Connectez-vous à votre espace client
+2. "Mes commandes" > sélectionnez l'article > "Retourner cet article"
+3. Choisissez le motif (défaut, erreur, changement d'avis, taille incorrecte)
+4. Imprimez l'étiquette de retour générée automatiquement
+5. Emballez soigneusement le produit
+6. Déposez en point relais ou remettez au transporteur
+
+Frais de retour :
+- Retour gratuit : article défectueux, erreur de notre part, article non conforme à la description
+- Retour payant (25 DH) : changement d'avis, taille incorrecte choisie par le client
+
+--- REMBOURSEMENTS ---
+
+Délai de remboursement :
+- Réception et vérification du retour : 2 à 3 jours ouvrés
+- Traitement du remboursement : 5 à 7 jours ouvrés après vérification
+- Apparition sur relevé bancaire : 3 à 5 jours supplémentaires selon la banque
+
+Modes de remboursement :
+- Carte bancaire : remboursement sur la carte utilisée lors de l'achat
+- Paiement à la livraison : virement bancaire ou bon d'achat au choix
+- Bon d'achat : disponible immédiatement, valable 1 an
+
+Remboursement partiel :
+Si seule une partie d'une commande est retournée, vous êtes remboursé du montant correspondant aux articles retournés. Les frais de livraison ne sont pas remboursés sauf en cas d'erreur de notre part.
+
+--- ÉCHANGES ---
+
+Vous pouvez échanger un article dans les 30 jours suivant la réception.
+Demande d'échange dans "Mes commandes" > "Échanger cet article".
+Si la nouvelle taille ou couleur est disponible, expédition sous 48h après réception de votre retour.
+Si rupture de stock, remboursement intégral ou bon d'achat proposé.

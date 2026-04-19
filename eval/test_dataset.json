@@ -1,0 +1,92 @@
+[
+  {
+    "categorie": "1 - Factuelle Simple",
+    "question": "Quels sont les horaires d'ouverture du service client ?",
+    "ground_truth": "Le service client est disponible du lundi au vendredi de 9h à 18h et le samedi de 9h à 13h. Le dimanche et les jours fériés, seul l'email est disponible.",
+    "source_attendue": "support_et_contact.txt"
+  },
+  {
+    "categorie": "1 - Factuelle Simple",
+    "question": "Quel est le délai de livraison standard au Maroc ?",
+    "ground_truth": "La livraison standard prend 3 à 5 jours ouvrés partout au Maroc. Elle est gratuite dès 300 DH d'achat, sinon 25 DH.",
+    "source_attendue": "faq.txt"
+  },
+  {
+    "categorie": "1 - Factuelle Simple",
+    "question": "Quels moyens de paiement sont acceptés ?",
+    "ground_truth": "ShopMaroc accepte les cartes bancaires Visa et Mastercard, le paiement à la livraison en espèces, le virement bancaire, CMI Pay, Orange Money, et le paiement en 3 fois sans frais pour les achats supérieurs à 1000 DH.",
+    "source_attendue": "faq.txt"
+  },
+  {
+    "categorie": "1 - Factuelle Simple",
+    "question": "Proposez-vous un essai gratuit ?",
+    "ground_truth": "ShopMaroc ne propose pas d'essai gratuit sur les produits mais offre 30 jours pour retourner tout article (satisfait ou remboursé). Pour l'abonnement ShopMaroc Premium, un essai gratuit de 30 jours est disponible pour les nouveaux membres.",
+    "source_attendue": "faq.txt"
+  },
+  {
+    "categorie": "1 - Factuelle Simple",
+    "question": "Comment contacter le support client ?",
+    "ground_truth": "Le support est joignable par téléphone au 05 22 00 00 00, par email à support@shopmaroc.ma (réponse sous 24h), via le chat en ligne sur le site aux heures d'ouverture, et sur les réseaux sociaux Facebook et Instagram.",
+    "source_attendue": "support_et_contact.txt"
+  },
+  {
+    "categorie": "1 - Factuelle Simple",
+    "question": "Existe-t-il une réduction pour les étudiants ?",
+    "ground_truth": "Oui, ShopMaroc propose une réduction de 15% pour les étudiants marocains vérifiés. Il faut soumettre une photo de la carte étudiante dans Mon compte > Vérification étudiante. Le code ETUDIANT15 est activé automatiquement après validation sous 24 à 48h. La réduction est valable une fois par mois sur commande minimum 200 DH.",
+    "source_attendue": "programme_fidelite.txt"
+  },
+  {
+    "categorie": "2 - Contextuelle",
+    "question": "Je n'ai pas reçu ma commande, que faire ?",
+    "ground_truth": "Si le délai est dépassé : 1) Vérifiez le numéro de suivi dans l'email d'expédition. 2) Vérifiez si un avis de passage a été laissé. 3) Contactez le transporteur avec ce numéro. 4) Si le problème persiste, contactez le support au 05 22 00 00 00 ou support@shopmaroc.ma avec votre numéro de commande. En cas de colis perdu confirmé, remboursement intégral ou renvoi sous 5 jours ouvrés.",
+    "source_attendue": "faq.txt"
+  },
+  {
+    "categorie": "2 - Contextuelle",
+    "question": "Puis-je annuler ma commande après expédition ?",
+    "ground_truth": "Non, une commande déjà expédiée ne peut pas être annulée directement. Vous devez réceptionner le colis puis initier un retour dans les 30 jours. Les frais de retour de 25 DH sont à votre charge pour un changement d'avis.",
+    "source_attendue": "faq.txt"
+  },
+  {
+    "categorie": "2 - Contextuelle",
+    "question": "Mon compte est bloqué, comment le débloquer rapidement ?",
+    "ground_truth": "Selon la cause : Si blocage après tentatives échouées, le compte se débloque automatiquement après 30 minutes ou via mot de passe oublié. Si blocage pour activité suspecte, contactez le support au 05 22 00 00 00 avec nom, email et numéro de commande, déblocage sous 2h ouvrées. Si blocage pour litige, email à contact@shopmaroc.ma, traitement sous 48h.",
+    "source_attendue": "guide_compte.txt"
+  },
+  {
+    "categorie": "2 - Contextuelle",
+    "question": "Comment retourner un article que je n'aime pas ?",
+    "ground_truth": "Connectez-vous à votre espace client, allez dans Mes commandes, sélectionnez l'article et cliquez Retourner. Choisissez le motif changement d'avis, imprimez l'étiquette et déposez en point relais. Les frais de retour de 25 DH sont à votre charge. Vous disposez de 30 jours après réception.",
+    "source_attendue": "Processus_de_Livraison_et_Retour_enriched.txt"
+  },
+  {
+    "categorie": "2 - Contextuelle",
+    "question": "Est-ce que la réduction étudiante est cumulable avec d'autres offres ?",
+    "ground_truth": "La réduction étudiante ETUDIANT15 de 15% n'est pas cumulable avec d'autres codes promo, mais elle est cumulable avec les points de fidélité du programme ShopMaroc Rewards.",
+    "source_attendue": "programme_fidelite.txt"
+  },
+  {
+    "categorie": "3 - Multi-étapes",
+    "question": "Je suis étudiant et je viens de recevoir un article défectueux, quelles sont toutes mes options ?",
+    "ground_truth": "En tant qu'étudiant avec article défectueux : 1) Retour gratuit (frais pris en charge car article défectueux). 2) Remboursement intégral sous 5 à 10 jours ouvrés ou échange. 3) La réduction étudiante ETUDIANT15 reste active pour votre prochain achat. Contactez support@shopmaroc.ma avec photos du défaut et numéro de commande.",
+    "source_attendue": "multiple"
+  },
+  {
+    "categorie": "3 - Multi-étapes",
+    "question": "Comment maximiser mes avantages en tant que client fidèle ?",
+    "ground_truth": "Pour maximiser les avantages : 1) Accumuler des points Rewards (1 DH = 1 point). 2) Atteindre le niveau Or (5000 points) pour livraison gratuite et support prioritaire. 3) Souscrire au Premium pour livraison express à 19 DH et double points. 4) Utiliser le parrainage pour gagner 50 DH par ami. 5) Activer les alertes ventes flash pour offres exclusives.",
+    "source_attendue": "programme_fidelite.txt"
+  },
+  {
+    "categorie": "3 - Multi-étapes",
+    "question": "Ma commande express n'est pas arrivée dans les délais, quels sont mes recours ?",
+    "ground_truth": "Pour commande express en retard : 1) Vérifiez le suivi transporteur. 2) Contactez le support au 05 22 00 00 00 avec numéro de commande. 3) Une compensation de 50 DH est accordée automatiquement pour les commandes express non livrées dans les délais. 4) Si colis perdu, remboursement intégral ou renvoi prioritaire.",
+    "source_attendue": "faq.txt"
+  },
+  {
+    "categorie": "3 - Multi-étapes",
+    "question": "Je souhaite annuler mon compte, que deviennent mes commandes en cours et mes points fidélité ?",
+    "ground_truth": "En cas de suppression de compte : Les commandes en cours seront honorées normalement jusqu'à livraison. Les points fidélité sont perdus à la suppression du compte. La suppression est effective sous 30 jours après demande à privacy@shopmaroc.ma. Les données sont conservées 5 ans pour obligations légales.",
+    "source_attendue": "guide_compte.txt"
+  }
+]

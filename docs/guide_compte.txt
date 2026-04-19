@@ -2,40 +2,65 @@
 
 --- CRÉER UN COMPTE ---
 1. Cliquez sur "S'inscrire" en haut de la page
-2. Renseignez votre prénom, nom, email et mot de passe
-3. Confirmez votre email en cliquant sur le lien reçu
-4. Votre compte est actif immédiatement
+2. Renseignez votre prénom, nom, email et mot de passe (min. 8 caractères)
+3. Confirmez votre email en cliquant sur le lien reçu dans les 24h
+4. Votre compte est actif immédiatement après confirmation
+
+--- CONNEXION ET MOT DE PASSE ---
+
+Mot de passe oublié :
+Cliquez sur "Mot de passe oublié" sur la page de connexion. Entrez votre email enregistré. Vous recevrez un lien de réinitialisation valable 1 heure. Si vous ne recevez pas l'email, vérifiez vos spams ou contactez support@shopmaroc.ma.
+
+Changer le mot de passe :
+"Mon compte" > "Sécurité" > "Changer le mot de passe". Entrez l'ancien puis le nouveau mot de passe. Un email de confirmation vous sera envoyé.
+
+--- COMPTE BLOQUÉ : CAUSES ET SOLUTIONS ---
+
+Pourquoi mon compte est-il bloqué ?
+Votre compte peut être bloqué pour les raisons suivantes :
+1. Trop de tentatives de connexion échouées (5 essais consécutifs incorrects)
+2. Activité suspecte détectée (connexion depuis un pays inhabituel, changement d'appareil)
+3. Signalement de fraude ou de non-paiement
+4. Violation des conditions d'utilisation
+
+Comment débloquer mon compte rapidement ?
+
+Cas 1 — Blocage temporaire après tentatives échouées :
+Le compte se débloque automatiquement après 30 minutes. Vous pouvez aussi cliquer sur "Mot de passe oublié" pour réinitialiser votre mot de passe et débloquer immédiatement.
+
+Cas 2 — Blocage pour activité suspecte :
+Contactez notre support immédiatement : téléphone 05 22 00 00 00 (lundi-vendredi 9h-18h, samedi 9h-13h) ou email support@shopmaroc.ma. Vous devrez confirmer votre identité en fournissant : votre nom complet, votre email, votre numéro de commande récent. Le déblocage est effectué sous 2h ouvrées.
+
+Cas 3 — Blocage pour litige ou fraude :
+Contactez notre service juridique à contact@shopmaroc.ma avec "Compte bloqué" en objet. Un examen du dossier est effectué sous 48h ouvrées.
+
+Que faire si je ne reconnais pas l'activité sur mon compte ?
+Contactez immédiatement le support au 05 22 00 00 00. Changez votre mot de passe depuis un autre appareil si vous avez accès. Ne partagez jamais votre mot de passe.
 
 --- GÉRER MON COMPTE ---
 
 Modifier mes informations personnelles :
 Connectez-vous > "Mon compte" > "Informations personnelles" > Modifiez et sauvegardez.
 
-Modifier mon mot de passe :
-"Mon compte" > "Sécurité" > "Changer le mot de passe". Un email de confirmation vous sera envoyé.
-
-Mot de passe oublié :
-Cliquez sur "Mot de passe oublié" sur la page de connexion. Entrez votre email et suivez les instructions.
-
 Supprimer mon compte :
-Envoyez une demande à privacy@shopmaroc.ma. La suppression est effective sous 30 jours. Vos commandes en cours seront honorées.
+Envoyez une demande à privacy@shopmaroc.ma. La suppression est effective sous 30 jours. Vos commandes en cours seront honorées. Les données sont conservées 5 ans pour des obligations légales.
 
 --- MES COMMANDES ---
 Retrouvez toutes vos commandes dans "Mon compte" > "Mes commandes".
-Vous pouvez y : suivre vos colis, télécharger vos factures, demander un retour, laisser un avis.
+Vous pouvez y : suivre vos colis, télécharger vos factures, demander un retour, laisser un avis produit, annuler une commande non expédiée.
 
 --- MES ADRESSES ---
 Vous pouvez enregistrer jusqu'à 5 adresses de livraison.
-"Mon compte" > "Mes adresses" > "Ajouter une adresse"
+"Mon compte" > "Mes adresses" > "Ajouter une adresse". Désignez une adresse par défaut pour accélérer vos commandes.
 
 --- MES MOYENS DE PAIEMENT ---
 Vous pouvez enregistrer jusqu'à 3 cartes bancaires pour payer plus rapidement.
-Vos données sont chiffrées et sécurisées par notre partenaire CMI.
+Vos données sont chiffrées et sécurisées par notre partenaire CMI (certification PCI-DSS).
 
 --- NOTIFICATIONS ---
-Choisissez vos préférences de notifications par email et SMS :
+Gérez vos préférences de notifications par email et SMS :
 - Confirmation de commande
-- Expédition et suivi
-- Promotions et offres spéciales
-- Newsletter hebdomadaire
-
+- Expédition et suivi de colis
+- Promotions et offres personnalisées
+- Rappels de panier abandonné
+- Newsletter hebdomadaire ShopMaroc
